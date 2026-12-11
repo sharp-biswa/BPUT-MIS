@@ -5,7 +5,7 @@ Full-stack Management Information System built for the Directorate of Training &
 ## Tech Stack
 
 - **Frontend:** React 19, Vite, React Router, Chart.js, SheetJS (`xlsx`), jsPDF, `docx`
-- **Backend:** Node.js, Express, Drizzle ORM, PostgreSQL (`pg`), JWT (`jsonwebtoken`), `bcryptjs`, Multer, Nodemailer
+- **Backend:** Node.js, Express, Drizzle ORM, PostgreSQL (`pg`), JWT (`jsonwebtoken`), `bcryptjs`, Multer and Nodemailer.
 
 ## Project Structure
 
