@@ -94,3 +94,9 @@ If you run `node src/syncDb.js` or `npm run reset`, a default administrator acco
 - **Password:** `Admin@123`
 
 > Change default credentials before deploying to any shared or production environment.
+
+## Contributors
+
+- **Biswaranjan Sahoo** ([@sharp-biswa](https://github.com/sharp-biswa)) — Project Maintainer
+- [@soumitroghosh035-design](https://github.com/soumitroghosh035-design) — Backend Developer
+
