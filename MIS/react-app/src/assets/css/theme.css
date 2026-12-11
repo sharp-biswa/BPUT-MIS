@@ -1,0 +1,343 @@
+/* ═══════════════════════════════════════════════════
+   BPUT T&P — CLASSICAL KONARK HERITAGE DESIGN SYSTEM
+   3-Colour Palette:
+   • Canvas: #fffcf2 (Konark Ivory Sandstone)
+   • Primary / Sidebar / Borders / Toggle: #873731 (Terracotta Crimson Sandstone)
+   • Accent: #c8963e (Temple Sun Gold) & #2b1b17 (Deep Stone Charcoal)
+   ═══════════════════════════════════════════════════ */
+:root {
+  --font-heritage: 'Times New Roman', Times, serif;
+  --font-heading: 'Roboto', 'Inter', 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  --font-body: 'Roboto', 'Inter', 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+
+  /* Smooth Geometry & Depth */
+  --radius-sm: 8px;
+  --radius-md: 12px;
+  --radius-lg: 16px;
+  --radius-xl: 22px;
+  --radius-full: 9999px;
+
+  /* Konark Thematic Core */
+  --konark-red: #873731;
+  --konark-red-hover: #702b26;
+  --konark-red-light: rgba(135, 55, 49, 0.12);
+  --konark-red-glow: rgba(135, 55, 49, 0.28);
+  --konark-ivory: #fffcf2;
+  --konark-gold: #c8963e;
+  --konark-gold-light: rgba(200, 150, 62, 0.16);
+
+  /* Brand Gradients (Konark Terracotta) */
+  --primary: #873731;
+  --primary-hover: #702b26;
+  --primary-gradient: linear-gradient(135deg, #873731 0%, #aa463e 100%);
+  --secondary: #c8963e;
+  --secondary-gradient: linear-gradient(135deg, #c8963e 0%, #873731 100%);
+  --emerald: #10b981;
+  --emerald-gradient: linear-gradient(135deg, #10b981 0%, #059669 100%);
+  --amber: #d97706;
+  --amber-gradient: linear-gradient(135deg, #d97706 0%, #b45309 100%);
+  --rose: #e11d48;
+  --rose-gradient: linear-gradient(135deg, #e11d48 0%, #be123c 100%);
+  --violet: #873731;
+  --violet-gradient: linear-gradient(135deg, #873731 0%, #c8963e 100%);
+}
+
+/* ════════════════════════════════════════
+   LIGHT MODE (Default — Classical Konark Sun Temple)
+   Background #fffcf2, Sidebar & Borders #873731
+   ════════════════════════════════════════ */
+:root,
+body[data-theme="light"] {
+  color-scheme: light;
+
+  --bg-gradient: radial-gradient(circle at 12% 10%, rgba(135, 55, 49, 0.05) 0%, transparent 40%),
+                 radial-gradient(circle at 88% 14%, rgba(200, 150, 62, 0.06) 0%, transparent 35%),
+                 radial-gradient(circle at 50% 90%, rgba(135, 55, 49, 0.03) 0%, transparent 45%),
+                 #fffcf2;
+
+  --surface: #ffffff;
+  --surface-alt: #fbf7ee;
+  --surface-hover: #f5eedb;
+  --border-light: rgba(135, 55, 49, 0.2);
+  --border-strong: #873731;
+
+  --sidebar-bg: #873731;
+  --sidebar-border: #702c27;
+  --sidebar-text: #f7e6d2;
+  --sidebar-text-bright: #ffffff;
+  --sidebar-active-bg: linear-gradient(135deg, rgba(255, 255, 255, 0.22) 0%, rgba(200, 150, 62, 0.35) 100%);
+  --sidebar-active-border: #fbbf24;
+
+  --primary-light: rgba(135, 55, 49, 0.12);
+  --primary-glow: rgba(135, 55, 49, 0.28);
+  --secondary-light: rgba(200, 150, 62, 0.15);
+  --emerald-light: #d1fae5;
+  --emerald-dark: #047857;
+  --amber-light: #fef3c7;
+  --amber-dark: #b45309;
+  --rose-light: #ffe4e6;
+  --rose-dark: #be123c;
+  --violet-light: #fdf2f2;
+  --violet-dark: #873731;
+
+  --text-main: #2b1b17;
+  --text-muted: #6b554e;
+  --text-dim: #997e76;
+
+  --shadow-subtle: 0 1px 4px rgba(135, 55, 49, 0.08);
+  --shadow-card: 0 4px 20px -4px rgba(135, 55, 49, 0.12), 0 2px 6px -1px rgba(135, 55, 49, 0.06);
+  --shadow-float: 0 20px 44px -10px rgba(135, 55, 49, 0.22), 0 8px 18px -5px rgba(135, 55, 49, 0.12);
+  --shadow-glow: 0 0 28px rgba(135, 55, 49, 0.22);
+
+  --topbar-bg: rgba(255, 252, 242, 0.92);
+  --scrollbar-thumb: rgba(135, 55, 49, 0.25);
+  --scrollbar-thumb-hover: rgba(135, 55, 49, 0.45);
+}
+
+/* ════════════════════════════════════════
+   DARK MODE (Night Temple Stone Theme)
+   ════════════════════════════════════════ */
+body[data-theme="dark"] {
+  color-scheme: dark;
+
+  --bg-gradient: radial-gradient(circle at 15% 15%, rgba(135, 55, 49, 0.18) 0%, transparent 45%),
+                 radial-gradient(circle at 85% 10%, rgba(200, 150, 62, 0.12) 0%, transparent 40%),
+                 radial-gradient(circle at 50% 85%, rgba(135, 55, 49, 0.10) 0%, transparent 50%),
+                 #140f0e;
+
+  --surface: #1e1514;
+  --surface-alt: #281c1a;
+  --surface-hover: #342422;
+  --border-light: rgba(200, 150, 62, 0.16);
+  --border-strong: #873731;
+
+  --sidebar-bg: #873731;
+  --sidebar-border: #6d2924;
+  --sidebar-text: #f5e4cf;
+  --sidebar-text-bright: #ffffff;
+  --sidebar-active-bg: linear-gradient(135deg, rgba(255, 255, 255, 0.25) 0%, rgba(200, 150, 62, 0.35) 100%);
+  --sidebar-active-border: #f59e0b;
+
+  --primary-light: rgba(135, 55, 49, 0.25);
+  --primary-glow: rgba(135, 55, 49, 0.45);
+  --secondary-light: rgba(200, 150, 62, 0.2);
+  --emerald-light: rgba(16, 185, 129, 0.15);
+  --emerald-dark: #34d399;
+  --amber-light: rgba(245, 158, 11, 0.15);
+  --amber-dark: #fbbf24;
+  --rose-light: rgba(244, 63, 94, 0.15);
+  --rose-dark: #fb7185;
+  --violet-light: rgba(135, 55, 49, 0.2);
+  --violet-dark: #d97706;
+
+  --text-main: #fffaf0;
+  --text-muted: #baa8a2;
+  --text-dim: #7a6a66;
+
+  --shadow-subtle: 0 2px 4px rgba(0, 0, 0, 0.35);
+  --shadow-card: 0 6px 24px -4px rgba(0, 0, 0, 0.45), 0 2px 8px -2px rgba(0, 0, 0, 0.3);
+  --shadow-float: 0 24px 48px -12px rgba(0, 0, 0, 0.6), 0 10px 20px -6px rgba(0, 0, 0, 0.4);
+  --shadow-glow: 0 0 35px rgba(135, 55, 49, 0.35);
+
+  --topbar-bg: rgba(20, 15, 14, 0.92);
+  --scrollbar-thumb: rgba(200, 150, 62, 0.25);
+  --scrollbar-thumb-hover: rgba(200, 150, 62, 0.45);
+}
+
+/* ═══════════════════════════════
+   BASE STYLES (BOTH MODES)
+   ═══════════════════════════════ */
+* { box-sizing: border-box; margin: 0; padding: 0; }
+
+body {
+  background: var(--bg-gradient);
+  background-attachment: fixed;
+  color: var(--text-main);
+  font-family: var(--font-body);
+  font-size: 13.5px;
+  line-height: 1.6;
+  -webkit-font-smoothing: antialiased;
+  min-height: 100vh;
+  overflow-x: hidden;
+  transition: background-color 0.4s ease, color 0.3s ease;
+}
+
+::-webkit-scrollbar { width: 6px; height: 6px; }
+::-webkit-scrollbar-track { background: transparent; }
+::-webkit-scrollbar-thumb {
+  background: var(--scrollbar-thumb);
+  border-radius: var(--radius-full);
+}
+::-webkit-scrollbar-thumb:hover { background: var(--scrollbar-thumb-hover); }
+
+/* ═══════════════════════════════
+   THEME TOGGLE PILL (Topbar)
+   ═══════════════════════════════ */
+.theme-toggle-pill {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  background: var(--surface);
+  border: 1.5px solid var(--konark-red);
+  border-radius: var(--radius-full);
+  padding: 4px 6px;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  box-shadow: var(--shadow-subtle);
+  user-select: none;
+}
+.theme-toggle-pill:hover {
+  border-color: var(--konark-red);
+  box-shadow: 0 0 12px var(--konark-red-glow);
+}
+.theme-toggle-track {
+  position: relative;
+  width: 38px;
+  height: 20px;
+  background: var(--konark-red);
+  border-radius: var(--radius-full);
+  transition: background 0.3s ease;
+}
+body[data-theme="dark"] .theme-toggle-track {
+  background: var(--konark-gold);
+}
+.theme-toggle-thumb {
+  position: absolute;
+  top: 2px;
+  left: 2px;
+  width: 16px;
+  height: 16px;
+  background: #fffcf2;
+  border-radius: 50%;
+  transition: transform 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+  box-shadow: 0 1px 4px rgba(0,0,0,0.25);
+}
+body[data-theme="dark"] .theme-toggle-thumb {
+  transform: translateX(18px);
+}
+.theme-toggle-icon {
+  font-size: 14px;
+  line-height: 1;
+}
+
+/* Light-mode surface overrides for smooth transitions & borders */
+body[data-theme="light"] .card,
+body[data-theme="light"] .stat-card,
+body[data-theme="light"] .sidebar,
+body[data-theme="light"] .topbar,
+body[data-theme="light"] .modal-box,
+body[data-theme="light"] .dropdown-menu {
+  transition: background-color 0.3s ease, border-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+body[data-theme="light"] .card,
+body[data-theme="light"] .stat-card {
+  border: 1.5px solid rgba(135, 55, 49, 0.22);
+}
+
+body[data-theme="light"] .card:hover,
+body[data-theme="light"] .stat-card:hover {
+  border-color: var(--konark-red);
+}
+
+/* Light-mode card text overrides */
+body[data-theme="light"] .card-title,
+body[data-theme="light"] .modal-title,
+body[data-theme="light"] .stat-value,
+body[data-theme="light"] .page-title {
+  color: var(--konark-red);
+  font-family: var(--font-heading);
+}
+
+body[data-theme="light"] th { 
+  background: #fbf3e4; 
+  color: var(--konark-red); 
+  border-bottom: 2px solid var(--konark-red);
+  font-weight: 700;
+  letter-spacing: 0.03em;
+}
+body[data-theme="light"] td { color: var(--text-main); border-bottom: 1px solid rgba(135, 55, 49, 0.12); }
+body[data-theme="light"] tr:hover td { background: #f7eedc; }
+
+body[data-theme="light"] .nav-btn {
+  color: var(--sidebar-text);
+}
+body[data-theme="light"] .nav-btn.active {
+  color: #fff;
+  background: rgba(255, 255, 255, 0.22);
+  border-color: #fbbf24;
+}
+body[data-theme="light"] #toast {
+  background: #ffffff;
+  border-color: var(--konark-red);
+  color: var(--text-main);
+}
+
+body[data-theme="light"] .upload-zone {
+  background: #fdfaf2;
+  border-color: var(--konark-red);
+}
+body[data-theme="light"] .upload-title { color: var(--konark-red); }
+
+body[data-theme="light"] .user-name { color: var(--konark-red); }
+body[data-theme="light"] .dropdown-item { color: var(--text-main); }
+body[data-theme="light"] .dropdown-item:hover { color: #fff; background: var(--konark-red); }
+
+body[data-theme="light"] select.filter-select option { background: #fffcf2; color: #2b1b17; }
+body[data-theme="light"] .field-group select option { background: #fffcf2; color: #2b1b17; }
+body[data-theme="light"] .field-group input,
+body[data-theme="light"] .field-group select,
+body[data-theme="light"] .field-group textarea,
+body[data-theme="light"] .search-box input,
+body[data-theme="light"] input.filter-input,
+body[data-theme="light"] select.filter-select {
+  color: var(--text-main);
+  background: var(--surface);
+  border: 1.5px solid rgba(135, 55, 49, 0.25);
+}
+body[data-theme="light"] .input-group input {
+  color: var(--text-main);
+  background: var(--surface-alt);
+  border: 1.5px solid rgba(135, 55, 49, 0.25);
+}
+body[data-theme="light"] .input-group input:focus,
+body[data-theme="light"] .search-box input:focus,
+body[data-theme="light"] input.filter-input:focus,
+body[data-theme="light"] select.filter-select:focus {
+  border-color: var(--konark-red);
+  box-shadow: 0 0 0 3px var(--konark-red-light);
+}
+
+body[data-theme="light"] .branch-card-val { color: var(--konark-red); }
+body[data-theme="light"] .wa-preview-bubble-area {
+  background: #fdf6ec;
+  border-color: var(--konark-gold);
+}
+
+/* ── Dark Mode Tab Navigation Overrides ── */
+body[data-theme="dark"] .tabs-nav {
+  border-bottom-color: var(--border-light);
+}
+body[data-theme="dark"] .tab-btn {
+  color: var(--text-muted);
+}
+body[data-theme="dark"] .tab-btn:hover {
+  color: var(--konark-gold);
+  background: rgba(200, 150, 62, 0.12);
+  border-bottom-color: rgba(200, 150, 62, 0.5);
+}
+body[data-theme="dark"] .tab-btn.active {
+  color: var(--konark-gold);
+  border-bottom-color: var(--konark-gold);
+  background: rgba(200, 150, 62, 0.2);
+}
+
+/* ── Dynamic Rotating Konark Chakra Animation ── */
+@keyframes rotateKonarkChakra {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}

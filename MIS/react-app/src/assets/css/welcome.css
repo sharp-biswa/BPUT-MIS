@@ -1,0 +1,1169 @@
+/* ═══════════════════════════════════════════════════
+   BPUT T&P — WELCOME PAGE & INTERNSHIP APPLICATION PORTAL
+   Classical Konark Heritage Design System
+   Palette: #fffcf2 (Canvas), #873731 (Terracotta Sandstone), #c8963e (Sun Temple Gold)
+   ═══════════════════════════════════════════════════ */
+
+.welcome-page-wrapper {
+  background-color: #fffcf2;
+  color: #2b1b17;
+  font-family: var(--font-body);
+  min-height: 100vh;
+  position: relative;
+  overflow-x: hidden;
+  background:
+    linear-gradient(rgba(255, 252, 242, 0.78), rgba(255, 252, 242, 0.84)),
+    url('/BPUT_ADMIN.jpeg') no-repeat center center fixed;
+  background-size: cover;
+}
+
+/* Konark Watermark Background */
+.welcome-chakra-bg {
+  position: absolute;
+  top: 60px;
+  right: -120px;
+  width: 580px;
+  height: 580px;
+  background: url('/konark-chakra.png') no-repeat center center;
+  background-size: contain;
+  opacity: 0.055;
+  pointer-events: none;
+  z-index: 0;
+  animation: slowWheelSpin 160s linear infinite;
+}
+
+@keyframes slowWheelSpin {
+  from {
+    transform: rotate(0deg);
+  }
+
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+/* ── Top Government / University Strip ── */
+.welcome-top-strip {
+  background: #873731;
+  color: #fffcf2;
+  padding: 7px 32px;
+  font-size: 11.5px;
+  letter-spacing: 0.04em;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-bottom: 2px solid #c8963e;
+  position: relative;
+  z-index: 10;
+}
+
+.welcome-top-strip-links {
+  display: flex;
+  gap: 20px;
+  align-items: center;
+}
+
+.welcome-top-strip-link {
+  color: #f7e6d2;
+  text-decoration: none;
+  font-weight: 600;
+  transition: color 0.15s;
+}
+
+.welcome-top-strip-link:hover {
+  color: #ffffff;
+  text-decoration: underline;
+}
+
+/* ── Main Masthead Banner ── */
+.welcome-masthead {
+  padding: 24px 36px;
+  background: linear-gradient(180deg, #ffffff 0%, #fffcf2 100%);
+  border-bottom: 3px double #873731;
+  position: relative;
+  z-index: 5;
+  box-shadow: 0 4px 20px rgba(135, 55, 49, 0.07);
+}
+
+.welcome-masthead-inner {
+  max-width: 1240px;
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+}
+
+.welcome-brand-group {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.welcome-bput-logo {
+  width: 90px;
+  height: 90px;
+  object-fit: contain;
+  filter: drop-shadow(0 3px 6px rgba(135, 55, 49, 0.2));
+  flex-shrink: 0;
+}
+
+.welcome-chakra-seal {
+  width: 82px;
+  height: 82px;
+  object-fit: contain;
+  filter: drop-shadow(0 3px 6px rgba(200, 150, 62, 0.25));
+  flex-shrink: 0;
+  animation: slowWheelSpin 90s linear infinite;
+}
+
+.welcome-titles {
+  display: flex;
+  flex-direction: column;
+}
+
+.welcome-state-label {
+  font-size: 11.5px;
+  text-transform: uppercase;
+  letter-spacing: 0.14em;
+  color: #873731;
+  font-weight: 800;
+  margin-bottom: 2px;
+}
+
+.welcome-univ-name {
+  font-family: var(--font-heritage), 'Cinzel', serif;
+  font-size: 26px;
+  font-weight: 800;
+  color: #873731;
+  line-height: 1.15;
+  letter-spacing: 0.02em;
+}
+
+.welcome-dept-name {
+  font-family: var(--font-heading);
+  font-size: 16px;
+  font-weight: 700;
+  color: #2b1b17;
+  margin-top: 4px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.welcome-dept-pill {
+  background: rgba(135, 55, 49, 0.12);
+  color: #873731;
+  font-size: 11px;
+  font-weight: 800;
+  padding: 2px 9px;
+  border-radius: var(--radius-full);
+  border: 1px solid rgba(135, 55, 49, 0.3);
+}
+
+.welcome-masthead-actions {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  flex-shrink: 0;
+}
+
+/* ── Masthead Navigation Links (replaces buttons) ── */
+.masthead-nav-links {
+  display: flex;
+  align-items: center;
+  gap: 2px;
+  flex-shrink: 0;
+}
+
+.masthead-nav-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  padding: 7px 14px;
+  font-family: var(--font-heading);
+  font-size: 12px;
+  font-weight: 700;
+  color: #873731;
+  text-decoration: none;
+  background: transparent;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background 0.18s ease, color 0.18s ease;
+  white-space: nowrap;
+  letter-spacing: 0.01em;
+}
+
+.masthead-nav-link:hover {
+  background: rgba(135, 55, 49, 0.09);
+  color: #5d2521;
+}
+
+.masthead-nav-link--highlight {
+  background: linear-gradient(135deg, #873731 0%, #5d2521 100%);
+  color: #fffcf2 !important;
+  border-radius: 7px;
+  box-shadow: 0 2px 8px rgba(135, 55, 49, 0.28);
+}
+
+.masthead-nav-link--highlight:hover {
+  background: linear-gradient(135deg, #9e3f39 0%, #6e2c27 100%) !important;
+  box-shadow: 0 4px 12px rgba(135, 55, 49, 0.42);
+}
+
+.masthead-nav-divider {
+  display: inline-block;
+  width: 1px;
+  height: 18px;
+  background: rgba(135, 55, 49, 0.22);
+  margin: 0 2px;
+  flex-shrink: 0;
+}
+
+/* ── Opportunities Dropdown Menu ── */
+.opportunities-dropdown-wrapper {
+  position: relative;
+  display: inline-block;
+}
+
+.opportunities-chevron {
+  transition: transform 0.25s cubic-bezier(0.16, 1, 0.3, 1);
+  flex-shrink: 0;
+}
+
+.opportunities-chevron.open {
+  transform: rotate(180deg);
+}
+
+.opportunities-dropdown-menu {
+  position: absolute;
+  top: calc(100% + 8px);
+  right: 0;
+  width: 290px;
+  background: #ffffff;
+  border: 1.5px solid rgba(200, 150, 62, 0.4);
+  border-radius: 12px;
+  box-shadow: 0 14px 36px -6px rgba(135, 55, 49, 0.22), 0 6px 16px rgba(0, 0, 0, 0.08);
+  padding: 8px;
+  z-index: 1000;
+  animation: slideDownFade 0.22s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+  transform-origin: top right;
+}
+
+@keyframes slideDownFade {
+  0% {
+    opacity: 0;
+    transform: translateY(-8px) scale(0.97);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+.opportunities-dropdown-header {
+  padding: 6px 10px 8px;
+  font-size: 11px;
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: #873731;
+  border-bottom: 1px solid rgba(135, 55, 49, 0.08);
+  margin-bottom: 6px;
+}
+
+.opportunity-dropdown-item {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 10px 12px;
+  border-radius: 8px;
+  text-decoration: none;
+  color: #2b1b17;
+  transition: all 0.2s cubic-bezier(0.16, 1, 0.3, 1);
+  cursor: pointer;
+}
+
+.opportunity-dropdown-item:hover {
+  background: rgba(200, 150, 62, 0.12);
+  transform: translateX(3px);
+}
+
+.opportunity-item-icon {
+  width: 36px;
+  height: 36px;
+  border-radius: 8px;
+  background: rgba(135, 55, 49, 0.08);
+  color: #873731;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  transition: all 0.2s ease;
+}
+
+.opportunity-dropdown-item:hover .opportunity-item-icon {
+  background: #873731;
+  color: #fffcf2;
+}
+
+.opportunity-item-text {
+  flex: 1;
+}
+
+.opportunity-item-title {
+  font-family: var(--font-heading);
+  font-weight: 700;
+  font-size: 13.5px;
+  color: #873731;
+  line-height: 1.25;
+}
+
+.opportunity-item-desc {
+  font-size: 11px;
+  color: #6b554e;
+  margin-top: 2px;
+}
+
+.opportunity-item-arrow {
+  color: #c8963e;
+  font-size: 13px;
+  transition: transform 0.2s ease;
+}
+
+.opportunity-dropdown-item:hover .opportunity-item-arrow {
+  transform: translateX(3px);
+  color: #873731;
+}
+
+/* ── Hero Section with Classical Konark Arch ── */
+.welcome-hero {
+  padding: 48px 36px 36px;
+  max-width: 1240px;
+  margin: 0 auto;
+  position: relative;
+  z-index: 2;
+}
+
+.welcome-hero-banner {
+  background: linear-gradient(135deg, #873731 0%, #682924 60%, #4a1915 100%);
+  border-radius: var(--radius-xl);
+  padding: 44px 48px;
+  color: #fffcf2;
+  position: relative;
+  overflow: hidden;
+  box-shadow: 0 16px 36px -8px rgba(135, 55, 49, 0.38), 0 4px 14px rgba(0, 0, 0, 0.15);
+  border: 1px solid rgba(200, 150, 62, 0.4);
+}
+
+.welcome-hero-banner::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background:
+    radial-gradient(circle at 85% 30%, rgba(200, 150, 62, 0.22) 0%, transparent 50%),
+    radial-gradient(circle at 15% 80%, rgba(255, 252, 242, 0.08) 0%, transparent 40%);
+  pointer-events: none;
+}
+
+.welcome-hero-wheel-watermark {
+  position: absolute;
+  right: -400px;
+  top: -200px;
+  bottom: -200px;
+  margin: auto 0;
+  width: 800px;
+  height: 800px;
+  opacity: 0.08;
+  background: url('/konark-chakra.png') no-repeat center center;
+  background-size: contain;
+  pointer-events: none;
+  animation: slowWheelSpin 120s linear infinite;
+}
+
+.welcome-hero-content {
+  position: relative;
+  z-index: 2;
+  max-width: 780px;
+}
+
+.welcome-badge-ribbon {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  background: rgba(200, 150, 62, 0.22);
+  border: 1px solid #c8963e;
+  color: #fffcf2;
+  padding: 6px 14px;
+  border-radius: var(--radius-full);
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.05em;
+  margin-bottom: 18px;
+  text-transform: uppercase;
+}
+
+.welcome-hero-title {
+  font-family: var(--font-heritage), 'Cinzel', serif;
+  font-size: 36px;
+  font-weight: 800;
+  line-height: 1.22;
+  margin-bottom: 14px;
+  letter-spacing: 0.01em;
+  color: #ffffff;
+  text-shadow: 0 2px 10px rgba(0, 0, 0, 0.3);
+}
+
+.welcome-hero-title span {
+  color: #fbbf24;
+}
+
+.welcome-hero-sub {
+  font-size: 15px;
+  line-height: 1.6;
+  color: #f7e6d2;
+  margin-bottom: 28px;
+  max-width: 680px;
+}
+
+.welcome-hero-btns {
+  display: flex;
+  gap: 14px;
+  flex-wrap: wrap;
+}
+
+/* ── Konark Themed Buttons ── */
+.btn-konark-primary {
+  background: linear-gradient(135deg, #c8963e 0%, #a47321 100%);
+  color: #201206;
+  font-family: var(--font-heading);
+  font-weight: 800;
+  font-size: 14px;
+  padding: 12px 26px;
+  border-radius: var(--radius-md);
+  border: 1px solid #fde047;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  text-decoration: none;
+  transition: all 0.2s ease;
+  box-shadow: 0 4px 14px rgba(200, 150, 62, 0.35);
+}
+
+.btn-konark-primary:hover {
+  transform: translateY(-2px);
+  background: linear-gradient(135deg, #d8a54c 0%, #b8822d 100%);
+  box-shadow: 0 6px 20px rgba(200, 150, 62, 0.5);
+  color: #1a0e04;
+}
+
+.btn-konark-secondary {
+  background: rgba(255, 252, 242, 0.12);
+  color: #fffcf2;
+  font-family: var(--font-heading);
+  font-weight: 700;
+  font-size: 14px;
+  padding: 12px 24px;
+  border-radius: var(--radius-md);
+  border: 1.5px solid rgba(255, 252, 242, 0.45);
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  text-decoration: none;
+  transition: all 0.2s ease;
+  backdrop-filter: blur(4px);
+}
+
+.btn-konark-secondary:hover {
+  background: rgba(255, 252, 242, 0.22);
+  border-color: #fffcf2;
+  transform: translateY(-2px);
+}
+
+.btn-konark-outline {
+  background: #ffffff;
+  color: #873731;
+  font-family: var(--font-heading);
+  font-weight: 800;
+  font-size: 13.5px;
+  padding: 10px 20px;
+  border-radius: var(--radius-md);
+  border: 2px solid #873731;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  text-decoration: none;
+  transition: all 0.2s ease;
+  box-shadow: 0 2px 6px rgba(135, 55, 49, 0.12);
+}
+
+.btn-konark-outline:hover {
+  background: #873731;
+  color: #fffcf2;
+  transform: translateY(-2px);
+  box-shadow: 0 6px 16px rgba(135, 55, 49, 0.25);
+}
+
+/* ── Classical Stats Ribbon ── */
+.welcome-stats-ribbon {
+  max-width: 1240px;
+  margin: -24px auto 36px;
+  padding: 0 36px;
+  position: relative;
+  z-index: 10;
+}
+
+.welcome-stats-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 16px;
+}
+
+.welcome-stat-card {
+  background: #ffffff;
+  border: 1px solid rgba(135, 55, 49, 0.2);
+  border-radius: var(--radius-lg);
+  padding: 20px 22px;
+  box-shadow: 0 8px 24px -4px rgba(135, 55, 49, 0.15);
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  transition: transform 0.2s, box-shadow 0.2s;
+  position: relative;
+  overflow: hidden;
+}
+
+.welcome-stat-card::after {
+  content: '';
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  height: 4px;
+  background: #873731;
+}
+
+.welcome-stat-card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 12px 28px -4px rgba(135, 55, 49, 0.24);
+}
+
+.welcome-stat-icon-wrap {
+  width: 48px;
+  height: 48px;
+  border-radius: var(--radius-md);
+  background: rgba(135, 55, 49, 0.1);
+  color: #873731;
+  font-size: 22px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  border: 1px solid rgba(135, 55, 49, 0.2);
+}
+
+.welcome-stat-val {
+  font-family: var(--font-heritage), 'Cinzel', serif;
+  font-size: 26px;
+  font-weight: 800;
+  color: #873731;
+  line-height: 1.1;
+}
+
+.welcome-stat-lbl {
+  font-size: 12px;
+  font-weight: 700;
+  color: #6b554e;
+  margin-top: 3px;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+}
+
+/* ── Section Titles with Konark Carvings ── */
+.welcome-section {
+  max-width: 1240px;
+  margin: 0 auto 48px;
+  padding: 0 36px;
+}
+
+.welcome-section-header {
+  text-align: center;
+  margin-bottom: 32px;
+  position: relative;
+}
+
+.welcome-section-pill {
+  display: inline-block;
+  font-size: 11px;
+  font-weight: 800;
+  color: #873731;
+  background: rgba(135, 55, 49, 0.12);
+  padding: 3px 14px;
+  border-radius: var(--radius-full);
+  border: 1px solid rgba(135, 55, 49, 0.3);
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  margin-bottom: 8px;
+}
+
+.welcome-section-title {
+  font-family: var(--font-heritage), 'Cinzel', serif;
+  font-size: 28px;
+  font-weight: 800;
+  color: #873731;
+  letter-spacing: 0.02em;
+}
+
+.welcome-section-desc {
+  font-size: 14px;
+  color: #6b554e;
+  margin-top: 6px;
+  max-width: 620px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.welcome-konark-ornament {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  margin-top: 10px;
+  color: #c8963e;
+}
+
+.welcome-konark-ornament::before,
+.welcome-konark-ornament::after {
+  content: '';
+  width: 60px;
+  height: 1.5px;
+  background: linear-gradient(90deg, transparent, #c8963e);
+}
+
+.welcome-konark-ornament::after {
+  background: linear-gradient(90deg, #c8963e, transparent);
+}
+
+/* ── Portal Gateway Cards (Grid of 4 or 5) ── */
+.welcome-gateways-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 22px;
+}
+
+.welcome-gateway-card {
+  background: #ffffff;
+  border: 1px solid rgba(135, 55, 49, 0.2);
+  border-radius: var(--radius-lg);
+  padding: 26px;
+  box-shadow: 0 4px 18px rgba(135, 55, 49, 0.08);
+  display: flex;
+  flex-direction: column;
+  transition: all 0.22s ease;
+  position: relative;
+}
+
+.welcome-gateway-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 12px 30px rgba(135, 55, 49, 0.18);
+  border-color: #873731;
+}
+
+.gateway-icon-badge {
+  width: 52px;
+  height: 52px;
+  border-radius: var(--radius-md);
+  background: #873731;
+  color: #fffcf2;
+  font-size: 24px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 18px;
+  box-shadow: 0 4px 12px rgba(135, 55, 49, 0.25);
+}
+
+.gateway-title {
+  font-family: var(--font-heading);
+  font-size: 18px;
+  font-weight: 800;
+  color: #873731;
+  margin-bottom: 8px;
+}
+
+.gateway-text {
+  font-size: 13px;
+  color: #6b554e;
+  line-height: 1.55;
+  margin-bottom: 20px;
+  flex: 1;
+}
+
+.gateway-action-link {
+  color: #873731;
+  font-weight: 800;
+  font-size: 13px;
+  text-decoration: none;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  transition: gap 0.15s;
+}
+
+.gateway-action-link:hover {
+  gap: 10px;
+  color: #a8463e;
+}
+
+/* ── Live Internship Opportunities Explorer Desk ── */
+.welcome-internship-explorer {
+  background: #ffffff;
+  border: 1px solid rgba(135, 55, 49, 0.2);
+  border-radius: var(--radius-xl);
+  padding: 32px;
+  box-shadow: 0 10px 32px rgba(135, 55, 49, 0.12);
+  margin-bottom: 48px;
+}
+
+.explorer-controls {
+  display: flex;
+  gap: 14px;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 24px;
+  padding-bottom: 18px;
+  border-bottom: 1.5px solid rgba(135, 55, 49, 0.2);
+}
+
+.explorer-search-input {
+  min-width: 280px;
+  flex: 1;
+  padding: 11px 16px;
+  background: #fffcf2;
+  border: 1.5px solid #873731;
+  border-radius: var(--radius-md);
+  font-family: var(--font-body);
+  font-size: 13.5px;
+  color: #2b1b17;
+  outline: none;
+}
+
+.explorer-search-input:focus {
+  box-shadow: 0 0 0 3px rgba(135, 55, 49, 0.18);
+}
+
+.explorer-filter-select {
+  padding: 10px 14px;
+  background: #fffcf2;
+  border: 1.5px solid #873731;
+  border-radius: var(--radius-md);
+  font-family: var(--font-body);
+  font-size: 13px;
+  font-weight: 700;
+  color: #2b1b17;
+  outline: none;
+  cursor: pointer;
+}
+
+.internship-cards-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 18px;
+}
+
+.intern-opportunity-card {
+  background: #fffcf2;
+  border: 1.5px solid rgba(135, 55, 49, 0.3);
+  border-radius: var(--radius-md);
+  padding: 20px;
+  transition: all 0.2s;
+  display: flex;
+  flex-direction: column;
+  position: relative;
+}
+
+.intern-opportunity-card:hover {
+  border-color: #873731;
+  box-shadow: 0 6px 20px rgba(135, 55, 49, 0.16);
+  transform: translateY(-2px);
+}
+
+.intern-card-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 10px;
+  margin-bottom: 10px;
+}
+
+.intern-company-title {
+  font-family: var(--font-heading);
+  font-size: 16px;
+  font-weight: 800;
+  color: #873731;
+}
+
+.intern-role-sub {
+  font-size: 12.5px;
+  font-weight: 600;
+  color: #6b554e;
+}
+
+.intern-tag-pill {
+  font-size: 10.5px;
+  font-weight: 800;
+  padding: 2px 8px;
+  border-radius: var(--radius-full);
+  background: rgba(135, 55, 49, 0.12);
+  color: #873731;
+  border: 1px solid rgba(135, 55, 49, 0.25);
+  flex-shrink: 0;
+}
+
+.intern-meta-row {
+  display: flex;
+  gap: 14px;
+  flex-wrap: wrap;
+  font-size: 12px;
+  color: #6b554e;
+  margin: 12px 0 16px;
+  padding: 8px 0;
+  border-top: 1px dashed rgba(135, 55, 49, 0.2);
+  border-bottom: 1px dashed rgba(135, 55, 49, 0.2);
+}
+
+.intern-meta-item {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+}
+
+.intern-apply-btn {
+  margin-top: auto;
+  width: 100%;
+  padding: 9px;
+  background: #873731;
+  color: #fffcf2;
+  border: none;
+  border-radius: var(--radius-sm);
+  font-family: var(--font-heading);
+  font-size: 12.5px;
+  font-weight: 700;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  transition: all 0.15s;
+}
+
+.intern-apply-btn:hover {
+  background: #a8463e;
+  box-shadow: 0 4px 12px rgba(135, 55, 49, 0.3);
+}
+
+/* ── Circulars & Notice Board ── */
+.welcome-notices-container {
+  display: grid;
+  grid-template-columns: 2fr 1.2fr;
+  gap: 24px;
+  margin-bottom: 48px;
+}
+
+.welcome-notice-board {
+  background: #ffffff;
+  border: 1px solid rgba(135, 55, 49, 0.2);
+  border-radius: var(--radius-lg);
+  padding: 26px;
+  box-shadow: 0 6px 20px rgba(135, 55, 49, 0.08);
+}
+
+.notice-board-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 18px;
+  padding-bottom: 12px;
+  border-bottom: 2px solid #873731;
+}
+
+.notice-board-title {
+  font-family: var(--font-heritage), 'Cinzel', serif;
+  font-size: 19px;
+  font-weight: 800;
+  color: #873731;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.notice-item {
+  padding: 14px 12px;
+  border-bottom: 1px solid rgba(135, 55, 49, 0.15);
+  display: flex;
+  gap: 14px;
+  align-items: flex-start;
+  transition: background 0.15s;
+}
+
+.notice-item:hover {
+  background: #fffcf2;
+}
+
+.notice-date-box {
+  background: #873731;
+  color: #fffcf2;
+  border-radius: var(--radius-sm);
+  padding: 6px 10px;
+  text-align: center;
+  flex-shrink: 0;
+  min-width: 52px;
+}
+
+.notice-date-day {
+  font-size: 16px;
+  font-weight: 800;
+  line-height: 1;
+}
+
+.notice-date-mo {
+  font-size: 10px;
+  text-transform: uppercase;
+  font-weight: 700;
+}
+
+.notice-content {
+  flex: 1;
+}
+
+.notice-text {
+  font-size: 13.5px;
+  font-weight: 600;
+  color: #2b1b17;
+  line-height: 1.45;
+  margin-bottom: 4px;
+}
+
+.notice-meta {
+  font-size: 11px;
+  color: #873731;
+  font-weight: 700;
+  display: flex;
+  gap: 12px;
+}
+
+/* ── Director Message Box ── */
+.welcome-director-box {
+  background: #fffcf2;
+  border: 1px solid rgba(135, 55, 49, 0.2);
+  border-radius: var(--radius-lg);
+  padding: 24px;
+  box-shadow: 0 6px 20px rgba(135, 55, 49, 0.08);
+  display: flex;
+  flex-direction: column;
+}
+
+.director-header {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  margin-bottom: 16px;
+}
+
+.director-avatar-badge {
+  width: 56px;
+  height: 56px;
+  border-radius: 50%;
+  background: #873731;
+  color: #fffcf2;
+  border: 2px solid #c8963e;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 24px;
+}
+
+.director-quote {
+  font-size: 13px;
+  line-height: 1.6;
+  color: #4a352f;
+  font-style: italic;
+  margin-bottom: 16px;
+  flex: 1;
+}
+
+.director-sign {
+  font-family: var(--font-heading);
+  font-size: 13.5px;
+  font-weight: 800;
+  color: #873731;
+}
+
+.director-title-sub {
+  font-size: 11px;
+  color: #6b554e;
+}
+
+/* ── Classical Konark Heritage Footer ── */
+.welcome-footer {
+  background: #873731;
+  color: #fffcf2;
+  padding: 48px 36px 24px;
+  border-top: 4px double #c8963e;
+  position: relative;
+  z-index: 10;
+}
+
+.welcome-footer-inner {
+  max-width: 1240px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: 1.35fr 0.95fr 1.05fr 1.65fr;
+  gap: 32px;
+  margin-bottom: 36px;
+  align-items: start;
+}
+
+.footer-col h4 {
+  font-family: var(--font-heritage), 'Cinzel', serif;
+  font-size: 15px;
+  font-weight: 800;
+  color: #fbbf24;
+  margin-top: 0;
+  margin-bottom: 14px;
+  letter-spacing: 0.03em;
+  line-height: 1.3;
+}
+
+.footer-col p,
+.footer-col li {
+  font-size: 12.5px;
+  line-height: 1.65;
+  color: #f7e6d2;
+}
+
+.footer-col ul {
+  list-style: none;
+}
+
+.footer-col ul li {
+  margin-bottom: 8px;
+}
+
+.footer-col ul li a {
+  color: #f7e6d2;
+  text-decoration: none;
+  transition: color 0.15s;
+}
+
+.footer-col ul li a:hover {
+  color: #ffffff;
+  text-decoration: underline;
+}
+
+.welcome-footer-bottom {
+  max-width: 1240px;
+  margin: 0 auto;
+  padding-top: 20px;
+  border-top: 1px solid rgba(255, 252, 242, 0.2);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 12px;
+  color: #f7e6d2;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+/* ── Interactive Modal for Student Quick Apply ── */
+.welcome-modal-overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(43, 27, 23, 0.7);
+  backdrop-filter: blur(6px);
+  z-index: 999;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+  animation: fadeIn 0.2s ease;
+}
+
+.welcome-modal-box {
+  background: #fffcf2;
+  border: 2.5px solid #873731;
+  border-radius: var(--radius-xl);
+  padding: 32px;
+  max-width: 520px;
+  width: 100%;
+  box-shadow: 0 20px 48px rgba(135, 55, 49, 0.35);
+  position: relative;
+}
+
+.welcome-modal-close {
+  position: absolute;
+  top: 16px;
+  right: 18px;
+  background: transparent;
+  border: none;
+  font-size: 20px;
+  color: #873731;
+  cursor: pointer;
+}
+
+/* Responsive adjustments */
+@media (max-width: 1024px) {
+  .welcome-stats-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .welcome-gateways-grid,
+  .internship-cards-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .welcome-notices-container {
+    grid-template-columns: 1fr;
+  }
+
+  .welcome-footer-inner {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 768px) {
+  .welcome-masthead-inner {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .welcome-brand-group {
+    flex-direction: column;
+  }
+
+  .welcome-hero-banner {
+    padding: 28px 24px;
+  }
+
+  .welcome-hero-title {
+    font-size: 26px;
+  }
+
+  .welcome-stats-grid,
+  .welcome-gateways-grid,
+  .internship-cards-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .welcome-footer-inner {
+    grid-template-columns: 1fr;
+  }
+}

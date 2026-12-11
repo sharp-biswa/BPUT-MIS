@@ -1,0 +1,214 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 1080" width="100%" height="100%" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <linearGradient id="goldTrace" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#fbbf24" stop-opacity="0.85" />
+      <stop offset="50%" stop-color="#c8963e" stop-opacity="0.6" />
+      <stop offset="100%" stop-color="#873731" stop-opacity="0.4" />
+    </linearGradient>
+
+    <linearGradient id="copperTrace" x1="100%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#e29b38" stop-opacity="0.75" />
+      <stop offset="100%" stop-color="#873731" stop-opacity="0.3" />
+    </linearGradient>
+
+    <filter id="circuitGlow" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="2" result="blur" />
+      <feComposite in="SourceGraphic" in2="blur" operator="over" />
+    </filter>
+
+    <style>
+      .pulse-trace-fast {
+        stroke-dasharray: 80, 260;
+        animation: pulseLine 6s linear infinite;
+      }
+      .pulse-trace-slow {
+        stroke-dasharray: 120, 380;
+        animation: pulseLine 10s linear infinite reverse;
+      }
+      .pulse-trace-medium {
+        stroke-dasharray: 90, 300;
+        animation: pulseLine 8s linear infinite;
+      }
+      .node-pulse {
+        animation: nodeBlink 3s ease-in-out infinite alternate;
+      }
+      @keyframes pulseLine {
+        from { stroke-dashoffset: 680; }
+        to { stroke-dashoffset: 0; }
+      }
+      @keyframes nodeBlink {
+        0% { r: 3.5px; opacity: 0.6; }
+        100% { r: 5.5px; opacity: 1; }
+      }
+    </style>
+  </defs>
+
+  <!-- BACKGROUND GRID / BUS LINES -->
+  <g stroke="rgba(200, 150, 62, 0.12)" stroke-width="0.75" fill="none">
+    <!-- Grid alignment coordinates -->
+    <line x1="0" y1="180" x2="1920" y2="180" stroke-dasharray="8 12" />
+    <line x1="0" y1="360" x2="1920" y2="360" stroke-dasharray="8 12" />
+    <line x1="0" y1="540" x2="1920" y2="540" stroke-dasharray="8 12" />
+    <line x1="0" y1="720" x2="1920" y2="720" stroke-dasharray="8 12" />
+    <line x1="0" y1="900" x2="1920" y2="900" stroke-dasharray="8 12" />
+
+    <line x1="240" y1="0" x2="240" y2="1080" stroke-dasharray="8 12" />
+    <line x1="480" y1="0" x2="480" y2="1080" stroke-dasharray="8 12" />
+    <line x1="720" y1="0" x2="720" y2="1080" stroke-dasharray="8 12" />
+    <line x1="1200" y1="0" x2="1200" y2="1080" stroke-dasharray="8 12" />
+    <line x1="1440" y1="0" x2="1440" y2="1080" stroke-dasharray="8 12" />
+    <line x1="1680" y1="0" x2="1680" y2="1080" stroke-dasharray="8 12" />
+  </g>
+
+  <!-- ================= TOP-LEFT CIRCUIT SYSTEM ================= -->
+  <g stroke="url(#goldTrace)" stroke-width="1.8" fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M 0 120 L 180 120 L 260 200 L 420 200 L 490 270 L 680 270" />
+    <path d="M 60 0 L 60 160 L 140 240 L 320 240 L 380 300 L 580 300 L 640 360 L 720 360" />
+    <path d="M 0 320 L 140 320 L 220 400 L 460 400 L 520 460 L 690 460" />
+    <path d="M 120 0 L 120 80 L 240 200 L 360 200 L 440 280 L 440 440 L 500 500 L 700 500" />
+    
+    <!-- Diagonal Data Bus Trunk -->
+    <path d="M 300 0 L 300 90 L 410 200 L 540 200 L 610 270 L 610 390 L 680 460 L 760 460" />
+    <path d="M 0 480 L 160 480 L 260 380 L 390 380 L 470 460 L 620 460" />
+  </g>
+
+  <!-- TOP-LEFT NODES & PADS -->
+  <g fill="#c8963e" stroke="#fbbf24" stroke-width="1.5">
+    <circle cx="180" cy="120" r="4" />
+    <circle cx="260" cy="200" r="3.5" />
+    <circle cx="420" cy="200" r="4.5" class="node-pulse" />
+    <circle cx="490" cy="270" r="3.5" />
+    <circle cx="680" cy="270" r="5" />
+    <circle cx="140" cy="240" r="3.5" />
+    <circle cx="320" cy="240" r="4" />
+    <circle cx="580" cy="300" r="4.5" />
+    <circle cx="720" cy="360" r="5" class="node-pulse" />
+    <circle cx="220" cy="400" r="4" />
+    <circle cx="460" cy="400" r="3.5" />
+    <circle cx="690" cy="460" r="5" />
+    <circle cx="700" cy="500" r="4.5" />
+    <circle cx="760" cy="460" r="5.5" class="node-pulse" />
+  </g>
+
+  <!-- ================= TOP-RIGHT CIRCUIT SYSTEM ================= -->
+  <g stroke="url(#goldTrace)" stroke-width="1.8" fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M 1920 140 L 1740 140 L 1660 220 L 1480 220 L 1410 290 L 1240 290" />
+    <path d="M 1860 0 L 1860 180 L 1760 280 L 1580 280 L 1500 360 L 1320 360 L 1260 420 L 1210 420" />
+    <path d="M 1920 350 L 1780 350 L 1700 430 L 1520 430 L 1440 510 L 1260 510" />
+    <path d="M 1790 0 L 1790 100 L 1680 210 L 1560 210 L 1480 290 L 1480 430 L 1410 500 L 1230 500" />
+    <path d="M 1620 0 L 1620 120 L 1520 220 L 1410 220 L 1340 290 L 1340 400 L 1270 470 L 1180 470" />
+  </g>
+
+  <!-- TOP-RIGHT NODES & PADS -->
+  <g fill="#c8963e" stroke="#fbbf24" stroke-width="1.5">
+    <circle cx="1740" cy="140" r="4" />
+    <circle cx="1660" cy="220" r="3.5" />
+    <circle cx="1480" cy="220" r="4.5" class="node-pulse" />
+    <circle cx="1240" cy="290" r="5" />
+    <circle cx="1760" cy="280" r="3.5" />
+    <circle cx="1580" cy="280" r="4" />
+    <circle cx="1320" cy="360" r="4.5" />
+    <circle cx="1210" cy="420" r="5" class="node-pulse" />
+    <circle cx="1700" cy="430" r="4" />
+    <circle cx="1520" cy="430" r="3.5" />
+    <circle cx="1260" cy="510" r="5" />
+    <circle cx="1230" cy="500" r="4.5" />
+    <circle cx="1180" cy="470" r="5.5" class="node-pulse" />
+  </g>
+
+  <!-- ================= BOTTOM-LEFT CIRCUIT SYSTEM ================= -->
+  <g stroke="url(#copperTrace)" stroke-width="1.8" fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M 0 940 L 190 940 L 280 850 L 450 850 L 520 780 L 710 780" />
+    <path d="M 80 1080 L 80 920 L 160 840 L 340 840 L 410 770 L 610 770 L 670 710 L 750 710" />
+    <path d="M 0 760 L 160 760 L 240 680 L 480 680 L 540 620 L 720 620" />
+    <path d="M 140 1080 L 140 980 L 250 870 L 370 870 L 460 780 L 460 660 L 520 600 L 710 600" />
+    <path d="M 280 1080 L 280 990 L 390 880 L 530 880 L 600 810 L 600 700 L 660 640 L 770 640" />
+  </g>
+
+  <!-- BOTTOM-LEFT NODES -->
+  <g fill="#c8963e" stroke="#fbbf24" stroke-width="1.5">
+    <circle cx="190" cy="940" r="4" />
+    <circle cx="280" cy="850" r="3.5" />
+    <circle cx="450" cy="850" r="4.5" class="node-pulse" />
+    <circle cx="710" cy="780" r="5" />
+    <circle cx="160" cy="840" r="3.5" />
+    <circle cx="340" cy="840" r="4" />
+    <circle cx="610" cy="770" r="4.5" />
+    <circle cx="750" cy="710" r="5" class="node-pulse" />
+    <circle cx="240" cy="680" r="4" />
+    <circle cx="480" cy="680" r="3.5" />
+    <circle cx="720" cy="620" r="5" />
+    <circle cx="710" cy="600" r="4.5" />
+    <circle cx="770" cy="640" r="5.5" class="node-pulse" />
+  </g>
+
+  <!-- ================= BOTTOM-RIGHT CIRCUIT SYSTEM ================= -->
+  <g stroke="url(#copperTrace)" stroke-width="1.8" fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M 1920 950 L 1720 950 L 1630 860 L 1460 860 L 1380 780 L 1220 780" />
+    <path d="M 1840 1080 L 1840 900 L 1750 810 L 1570 810 L 1490 730 L 1310 730 L 1250 670 L 1190 670" />
+    <path d="M 1920 740 L 1750 740 L 1670 660 L 1490 660 L 1420 590 L 1250 590" />
+    <path d="M 1760 1080 L 1760 960 L 1650 850 L 1530 850 L 1450 770 L 1450 640 L 1380 570 L 1210 570" />
+    <path d="M 1600 1080 L 1600 970 L 1500 870 L 1390 870 L 1320 800 L 1320 680 L 1260 620 L 1160 620" />
+  </g>
+
+  <!-- BOTTOM-RIGHT NODES -->
+  <g fill="#c8963e" stroke="#fbbf24" stroke-width="1.5">
+    <circle cx="1720" cy="950" r="4" />
+    <circle cx="1630" cy="860" r="3.5" />
+    <circle cx="1460" cy="860" r="4.5" class="node-pulse" />
+    <circle cx="1220" cy="780" r="5" />
+    <circle cx="1750" cy="810" r="3.5" />
+    <circle cx="1570" cy="810" r="4" />
+    <circle cx="1310" cy="730" r="4.5" />
+    <circle cx="1190" cy="670" r="5" class="node-pulse" />
+    <circle cx="1670" cy="660" r="4" />
+    <circle cx="1490" cy="660" r="3.5" />
+    <circle cx="1250" cy="590" r="5" />
+    <circle cx="1210" cy="570" r="4.5" />
+    <circle cx="1160" cy="620" r="5.5" class="node-pulse" />
+  </g>
+
+  <!-- ================= CENTER PROCESSOR / CARD BUS CONVERGENCE ================= -->
+  <!-- Microchip & Bus Radiations centered around [960, 540] where Login Card sits -->
+  <g stroke="rgba(200, 150, 62, 0.4)" stroke-width="1.2" fill="none">
+    <!-- Center IC Socket Corner Marks -->
+    <path d="M 700 240 L 740 240 L 740 200" />
+    <path d="M 1220 240 L 1180 240 L 1180 200" />
+    <path d="M 700 840 L 740 840 L 740 880" />
+    <path d="M 1220 840 L 1180 840 L 1180 880" />
+
+    <!-- Pin Array Leads (approaching login card boundaries) -->
+    <line x1="680" y1="340" x2="720" y2="340" />
+    <line x1="680" y1="380" x2="720" y2="380" />
+    <line x1="680" y1="420" x2="720" y2="420" />
+    <line x1="680" y1="460" x2="720" y2="460" />
+    <line x1="680" y1="500" x2="720" y2="500" />
+    <line x1="680" y1="540" x2="720" y2="540" />
+    <line x1="680" y1="580" x2="720" y2="580" />
+    <line x1="680" y1="620" x2="720" y2="620" />
+    <line x1="680" y1="660" x2="720" y2="660" />
+    <line x1="680" y1="700" x2="720" y2="700" />
+
+    <line x1="1200" y1="340" x2="1240" y2="340" />
+    <line x1="1200" y1="380" x2="1240" y2="380" />
+    <line x1="1200" y1="420" x2="1240" y2="420" />
+    <line x1="1200" y1="460" x2="1240" y2="460" />
+    <line x1="1200" y1="500" x2="1240" y2="500" />
+    <line x1="1200" y1="540" x2="1240" y2="540" />
+    <line x1="1200" y1="580" x2="1240" y2="580" />
+    <line x1="1200" y1="620" x2="1240" y2="620" />
+    <line x1="1200" y1="660" x2="1240" y2="660" />
+    <line x1="1200" y1="700" x2="1240" y2="700" />
+  </g>
+
+  <!-- ================= GLOWING PULSE DATA PACKETS ================= -->
+  <!-- Subtle travelling light pulses along main traces -->
+  <g stroke="#fef08a" stroke-width="2.5" fill="none" stroke-linecap="round" filter="url(#circuitGlow)">
+    <path class="pulse-trace-fast" d="M 0 120 L 180 120 L 260 200 L 420 200 L 490 270 L 680 270" />
+    <path class="pulse-trace-slow" d="M 1920 140 L 1740 140 L 1660 220 L 1480 220 L 1410 290 L 1240 290" />
+    <path class="pulse-trace-medium" d="M 0 940 L 190 940 L 280 850 L 450 850 L 520 780 L 710 780" />
+    <path class="pulse-trace-fast" d="M 1920 950 L 1720 950 L 1630 860 L 1460 860 L 1380 780 L 1220 780" />
+    <path class="pulse-trace-slow" d="M 60 0 L 60 160 L 140 240 L 320 240 L 380 300 L 580 300 L 640 360 L 720 360" />
+    <path class="pulse-trace-medium" d="M 1860 0 L 1860 180 L 1760 280 L 1580 280 L 1500 360 L 1320 360 L 1260 420 L 1210 420" />
+  </g>
+</svg>
